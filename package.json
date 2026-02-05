@@ -1,0 +1,9 @@
+{
+  "name": "thrift-stop-proxy",
+  "version": "1.0.0",
+  "description": "Proxy server for Thrift Stop app",
+  "type": "module",
+  "engines": {
+    "node": ">=18.x"
+  }
+}
